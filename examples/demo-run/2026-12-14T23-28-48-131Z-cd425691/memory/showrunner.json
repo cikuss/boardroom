@@ -1,0 +1,84 @@
+{
+  "agent": "showrunner",
+  "seen": [
+    "9c1ecaea-4d89-4a5d-bc89-23dc0aa19b41",
+    "5efe0bca-6258-4a7c-a663-806ad0bc27d2",
+    "1fda9911-1226-4cec-95fd-87c28f4a3d73",
+    "cc28cac1-7baa-43b0-b14a-991a7c45f1ad",
+    "04143326-88c5-41e2-bf35-7c73ba61a4f0",
+    "9eda04a3-71b6-4301-9129-3302f8a5a8f6",
+    "d50e40e1-31a7-4ff3-a151-ea10e0e9ec67"
+  ],
+  "history": [
+    {
+      "role": "user",
+      "content": "[message 9c1ecaea-4d89-4a5d-bc89-23dc0aa19b41 | from supervisor | type task]\n\n{\n  \"logline\": \"A lighthouse keeper receives letters from a ship that sank twenty years ago.\",\n  \"genre\": \"literary ghost story\",\n  \"maxRounds\": 1\n}",
+      "at": "2026-12-14T23:28:48.634Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a task to worldbuilder]\nBuild the world for this brief.",
+      "at": "2026-12-14T23:28:48.634Z"
+    },
+    {
+      "role": "user",
+      "content": "[message 5efe0bca-6258-4a7c-a663-806ad0bc27d2 | from worldbuilder | type draft | in reply to 69169853-f3e5-4f71-8d09-46482c06925c]\n\nWORLD: a northern lighthouse cut off by the tide. Letters arrive only at low tide. The lamp is amber, and it has not been dark in forty years.",
+      "at": "2026-12-14T23:28:48.745Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a task to character-lead (attached 5efe0bca-6258-4a7c-a663-806ad0bc27d2)]\nDesign the cast for this world.",
+      "at": "2026-12-14T23:28:48.745Z"
+    },
+    {
+      "role": "user",
+      "content": "[message 1fda9911-1226-4cec-95fd-87c28f4a3d73 | from character-lead | type draft | in reply to 55efd85d-62e3-4523-b874-0bc14d14ea4a]\n\nCAST: Mara Voss, the keeper, who schedules her grief; Tobin, her lost brother.",
+      "at": "2026-12-14T23:28:48.856Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a task to dialogue-writer (attached 5efe0bca-6258-4a7c-a663-806ad0bc27d2, 1fda9911-1226-4cec-95fd-87c28f4a3d73)]\nWrite the scene.",
+      "at": "2026-12-14T23:28:48.856Z"
+    },
+    {
+      "role": "user",
+      "content": "[message cc28cac1-7baa-43b0-b14a-991a7c45f1ad | from dialogue-writer | type draft | in reply to e246c94d-f6ca-4bf5-a6fe-651694071deb]\n\nMara found the letter dry on the wet step. She did not read it. She polished the brass until the tide had gone back out.",
+      "at": "2026-12-14T23:28:49.078Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a task to continuity-editor (attached cc28cac1-7baa-43b0-b14a-991a7c45f1ad)]\nReview this draft against the world and cast.",
+      "at": "2026-12-14T23:28:49.078Z"
+    },
+    {
+      "role": "user",
+      "content": "[message 04143326-88c5-41e2-bf35-7c73ba61a4f0 | from continuity-editor | type review | in reply to f6b172bb-3dc6-4756-a01e-d0f0362b12a6]\n\nVERDICT: revise\nShow how Mara recognises the handwriting; it is asserted, not seeded.",
+      "at": "2026-12-14T23:28:49.191Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a task to dialogue-writer (attached 04143326-88c5-41e2-bf35-7c73ba61a4f0)]\nRevise the scene to resolve the editor’s notes.",
+      "at": "2026-12-14T23:28:49.191Z"
+    },
+    {
+      "role": "user",
+      "content": "[message 9eda04a3-71b6-4301-9129-3302f8a5a8f6 | from dialogue-writer | type draft | in reply to 7ae303c7-52b9-42fe-b397-692e29cb17eb]\n\nMara found the letter dry on the wet step, sealed with tar the way the Meridian’s crew did it. She knew the hand at once. She did not read it; she polished the amber lamp until the tide had gone back out, and then she read it anyway.",
+      "at": "2026-12-14T23:28:49.308Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a task to continuity-editor (attached 9eda04a3-71b6-4301-9129-3302f8a5a8f6)]\nReview this draft against the world and cast.",
+      "at": "2026-12-14T23:28:49.308Z"
+    },
+    {
+      "role": "user",
+      "content": "[message d50e40e1-31a7-4ff3-a151-ea10e0e9ec67 | from continuity-editor | type review | in reply to 38f36c34-708a-4a54-8b5d-d5457cf37c3b]\n\nVERDICT: accept\nThe seed for the handwriting is now on the page.",
+      "at": "2026-12-14T23:28:49.422Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a final to supervisor (attached 9eda04a3-71b6-4301-9129-3302f8a5a8f6)]\nLow Tide",
+      "at": "2026-12-14T23:28:49.422Z"
+    }
+  ]
+}

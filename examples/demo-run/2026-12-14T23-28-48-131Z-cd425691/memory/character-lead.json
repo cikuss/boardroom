@@ -1,0 +1,18 @@
+{
+  "agent": "character-lead",
+  "seen": [
+    "55efd85d-62e3-4523-b874-0bc14d14ea4a"
+  ],
+  "history": [
+    {
+      "role": "user",
+      "content": "[message 55efd85d-62e3-4523-b874-0bc14d14ea4a | from showrunner | type task | in reply to 5efe0bca-6258-4a7c-a663-806ad0bc27d2]\n\nDesign the cast for this world.\n\n--- Attached [message 5efe0bca-6258-4a7c-a663-806ad0bc27d2 | from worldbuilder | type draft | in reply to 69169853-f3e5-4f71-8d09-46482c06925c]\nWORLD: a northern lighthouse cut off by the tide. Letters arrive only at low tide. The lamp is amber, and it has not been dark in forty years.",
+      "at": "2026-12-14T23:28:48.837Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a draft to showrunner]\nCAST: Mara Voss, the keeper, who schedules her grief; Tobin, her lost brother.",
+      "at": "2026-12-14T23:28:48.837Z"
+    }
+  ]
+}

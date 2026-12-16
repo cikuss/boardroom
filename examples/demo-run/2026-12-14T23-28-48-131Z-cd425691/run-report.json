@@ -1,0 +1,16 @@
+{
+  "title": "Low Tide",
+  "startedAt": "2026-12-14T23:28:48.139Z",
+  "finishedAt": "2026-12-14T23:28:49.471Z",
+  "durationMs": 1332,
+  "messageCount": 16,
+  "messagesByRole": {
+    "supervisor": 1,
+    "showrunner": 7,
+    "worldbuilder": 2,
+    "character-lead": 1,
+    "dialogue-writer": 3,
+    "continuity-editor": 2
+  },
+  "boardPath": "examples\\demo-run\\2026-12-14T23-28-48-131Z-cd425691\\shared\\board.jsonl"
+}

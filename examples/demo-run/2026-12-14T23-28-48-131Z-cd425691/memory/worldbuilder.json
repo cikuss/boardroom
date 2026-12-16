@@ -1,0 +1,29 @@
+{
+  "agent": "worldbuilder",
+  "seen": [
+    "69169853-f3e5-4f71-8d09-46482c06925c",
+    "d3c43f9f-86bb-49d7-b97b-062170cc95fe"
+  ],
+  "history": [
+    {
+      "role": "user",
+      "content": "[message 69169853-f3e5-4f71-8d09-46482c06925c | from showrunner | type task | in reply to 9c1ecaea-4d89-4a5d-bc89-23dc0aa19b41]\n\nBuild the world for this brief.",
+      "at": "2026-12-14T23:28:48.741Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a draft to showrunner]\nWORLD: a northern lighthouse cut off by the tide. Letters arrive only at low tide. The lamp is amber, and it has not been dark in forty years.",
+      "at": "2026-12-14T23:28:48.741Z"
+    },
+    {
+      "role": "user",
+      "content": "[message d3c43f9f-86bb-49d7-b97b-062170cc95fe | from dialogue-writer | type question | in reply to bcec039a-024c-4e6c-aa0a-86e66a61a674]\n\nWhat colour is the lamp, and has it ever gone dark?",
+      "at": "2026-12-14T23:28:48.958Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a answer to dialogue-writer]\nThe lamp is amber, as in my bible, and it has never been dark.",
+      "at": "2026-12-14T23:28:48.958Z"
+    }
+  ]
+}

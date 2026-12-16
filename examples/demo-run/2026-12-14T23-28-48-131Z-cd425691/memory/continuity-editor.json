@@ -1,0 +1,29 @@
+{
+  "agent": "continuity-editor",
+  "seen": [
+    "f6b172bb-3dc6-4756-a01e-d0f0362b12a6",
+    "38f36c34-708a-4a54-8b5d-d5457cf37c3b"
+  ],
+  "history": [
+    {
+      "role": "user",
+      "content": "[message f6b172bb-3dc6-4756-a01e-d0f0362b12a6 | from showrunner | type task | in reply to cc28cac1-7baa-43b0-b14a-991a7c45f1ad]\n\nReview this draft against the world and cast.\n\n--- Attached [message cc28cac1-7baa-43b0-b14a-991a7c45f1ad | from dialogue-writer | type draft | in reply to e246c94d-f6ca-4bf5-a6fe-651694071deb]\nMara found the letter dry on the wet step. She did not read it. She polished the brass until the tide had gone back out.",
+      "at": "2026-12-14T23:28:49.168Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a review to showrunner]\nVERDICT: revise\nShow how Mara recognises the handwriting; it is asserted, not seeded.",
+      "at": "2026-12-14T23:28:49.168Z"
+    },
+    {
+      "role": "user",
+      "content": "[message 38f36c34-708a-4a54-8b5d-d5457cf37c3b | from showrunner | type task | in reply to 9eda04a3-71b6-4301-9129-3302f8a5a8f6]\n\nReview this draft against the world and cast.\n\n--- Attached [message 9eda04a3-71b6-4301-9129-3302f8a5a8f6 | from dialogue-writer | type draft | in reply to 7ae303c7-52b9-42fe-b397-692e29cb17eb]\nMara found the letter dry on the wet step, sealed with tar the way the Meridian’s crew did it. She knew the hand at once. She did not read it; she polished the amber lamp until the tide had gone back out, and then she read it anyway.",
+      "at": "2026-12-14T23:28:49.409Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Done for this turn.\n\n[I posted a review to showrunner]\nVERDICT: accept\nThe seed for the handwriting is now on the page.",
+      "at": "2026-12-14T23:28:49.409Z"
+    }
+  ]
+}
